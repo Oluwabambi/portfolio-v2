@@ -1,34 +1,43 @@
-import React, { useEffect } from 'react'
-import AOS from "aos";
-import "aos/dist/aos.css";
-import bambiImg from "../assets/images/bambi-icon.png"
+import { Link } from "react-router-dom";
 
 const Home = () => {
-    useEffect(()=>{
-        AOS.init()
-    }, [])
   return (
-    <div data-aos="fade-right" data-aos-duration="1500" className="home-sect sect-space">
-      {/* <div className="balls"></div> */}
-      <div className="hero-sect">
-        {/* <div className="overlay"></div> */}
-        <div className="first-sect">
-          <h1>AWE OLUWABAMBI</h1>
-          <h1>FRONTEND DEVELOPER</h1>
+    <main className="page home-sect">
+      <section className="hero-sect hero-sect--solo">
+        <div className="first-sect hero-copy">
+          <p className="hero-eyebrow">Fullstack Developer · Lagos</p>
+          <h1 className="hero-name">Awe Oluwabambi</h1>
+          <h2 className="hero-role">I transform ideas into functional products.</h2>
           <p className="f-text">
-            I build responsive and well-functional websites and web applications.
+            Designing clear interfaces and dependable backends for brands that
+            want work that feels intentional — not just functional.
           </p>
           <div className="btns">
-            <button className="home-btn transp-btn">View My CV</button>
-            <button className="home-btn beige-btn">Get in touch</button>
+            <Link className="home-btn beige-btn" to="/portfolio">
+              View my work
+            </Link>
+            <Link className="home-btn transp-btn" to="/contact">
+              Get in touch
+            </Link>
+          </div>
+          <div className="hero-meta">
+            <div className="hero-meta-item">
+              <strong>5+</strong>
+              <span>Years building products</span>
+            </div>
+            <div className="hero-meta-item">
+              <strong>6+</strong>
+              <span>Featured projects</span>
+            </div>
+            <div className="hero-meta-item">
+              <strong>Fullstack</strong>
+              <span>React · Node · Nest · Next</span>
+            </div>
           </div>
         </div>
-        <div className="second-sect">
-          <img src={bambiImg} alt="" />
-        </div>
-      </div>
-    </div>
+      </section>
+    </main>
   );
-}
+};
 
-export default Home
+export default Home;

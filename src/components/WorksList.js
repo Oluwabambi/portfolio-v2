@@ -1,61 +1,96 @@
-import flavo from "../assets/images/flavo.png"; 
-import businessFinder from "../assets/images/businessfinder.png"; 
-import cloudbrick from "../assets/images/cloudbrick.png"; 
-import recipeApp from "../assets/images/recipe-app.png"; 
-import trusoft from "../assets/images/trusoft.png"; 
 import portfolio from "../assets/images/portfoliov1.png"; 
-
+import fave from "../assets/images/fave.png"; 
+import papertracc from "../assets/images/papertracc.png"; 
+import beautyEssentialsStore from "../assets/images/beauty_essentials.png"; 
+import peaceIbadinBeautyLounge from "../assets/images/peace_ibadin.png"; 
+import penielTDA from "../assets/images/peniel_tda.png"; 
+import lotusOnboarding from "../assets/images/lotus_onboarding.png"; 
+import daganaBlessingMUA from "../assets/images/dagana_blessing.png"; 
+import upperlinkLLC from "../assets/images/upperlink_llc.png"; 
 
 export const data = [
   {
     id: 1,
-    name: "Restaurant App",
-    summary: "Restaurant App done using ReactJS",
-    src: flavo,
-    link: "https://flavo.netlify.app",
+    name: "FAVE",
+    summary: "Curated social commerce marketplace for discovering quality brands.",
+    src: fave,
+    link: "https://faveshq.com",
     tools: [
-      { id: 1, name: 'React'}
+      { id: 1, name: 'Next.js'},
+      {id: 2, name: 'Tailwind CSS'}
   ]},
   {
     id: 2,
-    name: "Job Assessment App",
-    summary: "Assessment application to check eligibility to apply for roles",
-    src: trusoft,
-    link: "http://trusoft-intern-assessment.herokuapp.com/profile",
+    name: "Papertracc",
+    summary: "Bookkeeping software for Nigerian businesses — banking, AI reconciliation, and reporting.",
+    src: papertracc,
+    link: "http://papertracc.com",
     tools: [
-      { id: 1, name: 'Angular'}]
+      { id: 1, name: 'Next.js'},
+      {id: 2, name: 'Tailwind CSS'}
+    ]
   },
   {
     id: 3,
-    name: "Cloudbrick Limited",
-    summary: "Web application for tech company showcasing their services.",
-    src: cloudbrick,
-    link: "https://cloudbrick.netlify.app/",
+    name: "Beauty Essentials Store",
+    summary: "Nigeria’s global beauty shop for curated skincare, haircare, and makeup brands.",
+    src: beautyEssentialsStore,
+    link: "https://www.beauty-essentialsstore.com/",
+    tools: [
+      { id: 1, name: 'Next.js'}, 
+      {id: 2, name: 'Tailwind CSS'}
+    ]
+  },
+  {
+    id: 4,
+    name: "Dagana Blessing MUA",
+    summary: "Makeup brand site for glam services, products, and digital beauty courses.",
+    src: daganaBlessingMUA,
+    link: "https://www.daganablessingmua.com",
+    tools: [
+      { id: 1, name: 'Next.js'}, {id: 2, name: 'Tailwind CSS'}]
+  },
+  {
+    id: 5,
+    name: "Peace Ibadin Beauty Lounge",
+    summary: "Luxury makeup lounge site with bridal, studio, and home-service booking.",
+    src: peaceIbadinBeautyLounge,
+    link: "https://www.peaceibadinmakeup.com/",
+    tools: [
+      { id: 1, name: 'Next.js'}, {id: 2, name: 'Tailwind CSS'}
+    ]
+  },
+  {
+    id: 6,
+    name: "Peniel by TDA",
+    summary: "Menswear atelier storefront for bespoke suits, agbadas, and accessories.",
+    src: penielTDA,
+    link: "https://www.penieltda.com/",
+    tools: [
+      { id: 1, name: 'Next.js'}, {id: 2, name: 'Tailwind CSS'}]
+  },
+  {
+    id: 7,
+    name: "Upperlink Subsidiary LLC",
+    summary: "Corporate site for Upperlink’s US arm — bespoke software and digital financial services.",
+    src: upperlinkLLC,
+    link: "https://upperlink-llc.uplsv.com.ng/",
     tools: [
       { id: 1, name: 'Angular'}, {id: 2, name: 'Bootstrap'}]
   },
   {
-    id: 4,
-    name: "Business Finder",
-    summary: "Web application for registrering  and finding businesses in a specific area.",
-    src: businessFinder,
-    link: "https://business-finderng.netlify.app/",
+    id: 8,
+    name: "Lotus Onboarding",
+    summary: "Corporate onboarding portal for Lotus Bank’s multi-account monitoring system.",
+    src: lotusOnboarding,
+    link: "https://lotusonboarding.uplsv.com.ng/",
     tools: [
-      { id: 1, name: 'Angular'}, {id: 2, name: 'Laravel'}, {id: 3, name: 'Bootstrap'}]
+      { id: 1, name: 'Angular'}, {id: 2, name: 'Bootstrap'}]
   },
   {
-    id: 5,
-    name: "Recipe App",
-    summary: "Recipe application made with Angular",
-    src: recipeApp,
-    link: "https://frontend-recipe-app.netlify.app/",
-    tools: [
-      { id: 1, name: 'Angular'}, {id: 2, name: 'Boostrap'}]
-  },
-  {
-    id: 6,
-    name: "Portfolio",
-    summary: "Portfolio website  built using Angular",
+    id: 9,
+    name: "Portfolio V1",
+    summary: "Earlier personal portfolio built to showcase projects and experience.",
     src: portfolio,
     link: "https://awebambi.netlify.app/",
     tools: [

@@ -1,60 +1,73 @@
-import {useState,useEffect} from 'react'
-import { data } from '../components/Experiences'
-import AOS from 'aos';
-import ExperienceSection from './ExperienceSection';
-import SkillsSection from './SkillsSection';
-
+import { useState } from "react";
+import { data } from "../components/Experiences";
+import ExperienceSection from "./ExperienceSection";
+import SkillsSection from "./SkillsSection";
 
 const About = () => {
-  useEffect(() => {
-    AOS.init();
-  }, []);
-  const [clicked, setClicked] = useState(null);
+  const [clicked, setClicked] = useState(1);
 
-  const toggle = (o) => {
-    if (clicked === o) {
-      return setClicked(null)
-    }
-    setClicked(o)
-  }
+  const toggle = (section) => {
+    setClicked((current) => (current === section ? null : section));
+  };
+
   return (
-    <div data-aos="fade-right" data-aos-duration="1500" className="about-sect sect-space">
-      <div className="title-sect">
-        <span className="about-line"></span>
+    <main className="page about-sect">
+      <div className="title-sect reveal">
+        <span className="about-line" aria-hidden="true" />
         <h1 className="about-title">About Me</h1>
-        <span className="about-line"></span>
       </div>
-      <h1> Hello, I'm <span className='about-name'> Awe Oluwabambi</span></h1>
-      <p className='about-summ'>
-        I am a frontend developer with industry experience in building
-        responsive and weel functional web applications. I am a developer based
-        in Lagos, Nigeria focused on creating interactive digital experiences on
-        the web, working with brands and industry leaders.
-      </p>
-      <div className='xp-sect'>
-        <h3 className='a-title' onClick={() => toggle(1)}>
-          EXPERIENCE <i className={ `fa-solid fs-4 ${clicked === 1 ? 'fa-circle-chevron-down' : 'fa-circle-chevron-right'} ` }></i>
-        </h3>
-        <div className="container-fluid">  
-          <div className={clicked === 1 ? 'items row show' : 'items row'}>
-            {data.map((item) => (
-              <ExperienceSection key={item.id} {...item}></ExperienceSection>
-            ) )}
-          </div>
-        </div>
-        <h3 className='a-title' onClick={() => toggle(2)}>
-          SKILLS <i className={ `fa-solid fs-4 ${clicked === 2 ? 'fa-circle-chevron-down' : 'fa-circle-chevron-right'} ` }></i>
-        </h3>
-        <div className="container-fluid">
-          <div className={clicked === 2 ? 'items row show' : 'items row'}>
-            {/* { skills.map((skill) => ( */}
-              <SkillsSection />
-            {/* ))} */}
-          </div>
-        </div>
-      </div>
-    </div>
-  );
-}
 
-export default About
+      <h2 className="about-greeting reveal delay-1">
+        Hello, I’m <span className="about-name">Awe Oluwabambi</span>
+      </h2>
+      <p className="about-summ reveal delay-2">
+        I’m a fullstack developer with industry experience building responsive,
+        well-functional web applications end to end. Based in Lagos, Nigeria, I
+        focus on creating interactive digital experiences for brands and
+        industry leaders — with clarity, craft, and attention to detail.
+      </p>
+
+      <div className="xp-sect reveal delay-3">
+        <div className={`accordion-panel${clicked === 1 ? " open" : ""}`}>
+          <button
+            className="a-title"
+            type="button"
+            aria-expanded={clicked === 1}
+            onClick={() => toggle(1)}
+          >
+            Experience
+            <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+          </button>
+          <div
+            className={clicked === 1 ? "items show" : "items"}
+            aria-hidden={clicked !== 1}
+          >
+            {data.map((item) => (
+              <ExperienceSection key={item.id} {...item} />
+            ))}
+          </div>
+        </div>
+
+        <div className={`accordion-panel${clicked === 2 ? " open" : ""}`}>
+          <button
+            className="a-title"
+            type="button"
+            aria-expanded={clicked === 2}
+            onClick={() => toggle(2)}
+          >
+            Skills
+            <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+          </button>
+          <div
+            className={clicked === 2 ? "items show" : "items"}
+            aria-hidden={clicked !== 2}
+          >
+            <SkillsSection />
+          </div>
+        </div>
+      </div>
+    </main>
+  );
+};
+
+export default About;

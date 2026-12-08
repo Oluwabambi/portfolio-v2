@@ -1,10 +1,17 @@
 export const data = [
   {
     id: 1,
+    companyName: "FAVE",
+    position: "Frontend Developer",
+    period: "November 2024 - Present",
+    summary: "I work as a frontend developer at FAVE, a company that provides a platform for businesses to manage their customers and orders."
+  },
+  {
+    id: 1,
     companyName: "Upperlink Limited",
     position: "Frontend Developer",
     period: "December 2020 - Present",
-    summary: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa, dicta vitae est maiores quos quod!"
+    summary: ""
   },
   {
     id: 2,
