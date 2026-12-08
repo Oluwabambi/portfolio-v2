@@ -26,7 +26,7 @@ const Home = () => {
               <span>Years building products</span>
             </div>
             <div className="hero-meta-item">
-              <strong>6+</strong>
+              <strong>10+</strong>
               <span>Featured projects</span>
             </div>
             <div className="hero-meta-item">
