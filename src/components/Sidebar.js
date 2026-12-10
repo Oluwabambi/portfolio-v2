@@ -39,7 +39,7 @@ const Sidebar = () => {
       </Link>
 
       <button
-        className={`nav-toggle${menuOpen ? " open" : ""}`}
+        className={`ms-auto nav-toggle${menuOpen ? " open" : ""}`}
         type="button"
         aria-label={menuOpen ? "Close menu" : "Open menu"}
         aria-expanded={menuOpen}
